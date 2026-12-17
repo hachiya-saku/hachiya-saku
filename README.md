@@ -11,6 +11,8 @@
 
 正在构建 [OfferPath](https://github.com/hachiya-saku/offerpath-frontend)，也在持续整理 [KijiFlow](https://github.com/hachiya-saku/kiji-flow)。
 
+在 [第零页 · Page Zero](https://blog.hachiya-saku.com/) 写[博客](https://blog.hachiya-saku.com/blog/)，用[照片](https://blog.hachiya-saku.com/photography/)记录旅途，在[地图](https://blog.hachiya-saku.com/footprints/)上回看走过的路。
+
 `React` · `TypeScript` · `NestJS` · `PostgreSQL`
 
 <sub>Somewhere between the first commit and the version that finally feels inevitable.</sub>
